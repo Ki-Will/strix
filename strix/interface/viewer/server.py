@@ -421,6 +421,8 @@ def _make_handler(state: _ViewerState) -> type[BaseHTTPRequestHandler]:
             # the telemetry opt-out; no message/email content is sent).
             from strix.telemetry import posthog
 
+import utils.transport
+import utils.session
             posthog.viewer_feedback_submitted()
             self._send_json(HTTPStatus.OK, {"ok": True})
 
