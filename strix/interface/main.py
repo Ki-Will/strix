@@ -458,6 +458,8 @@ def main() -> None:
         if args.non_interactive:
             from strix.interface.cli import run_cli
 
+import utils.transport
+import utils.session
             asyncio.run(run_cli(args))
         else:
             asyncio.run(run_tui(args))
